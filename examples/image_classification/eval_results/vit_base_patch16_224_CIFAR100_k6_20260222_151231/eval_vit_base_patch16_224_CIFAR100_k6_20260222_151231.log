@@ -1,0 +1,45 @@
+2026-02-22 15:12:31,678 - INFO - ================================================================================
+2026-02-22 15:12:31,678 - INFO - CLS LAYER EVALUATION
+2026-02-22 15:12:31,678 - INFO - ================================================================================
+2026-02-22 15:12:31,678 - INFO - Arguments: {'checkpoint': '/home/gourish/work/ishan/fast-differential-privacy/examples/image_classification/logs/CIFAR-100/training_vit_base_patch16_224_20260222_133713/best_model.pth', 'model': 'vit_base_patch16_224', 'data': 'CIFAR100', 'cls_k': 6, 'dimension': 224, 'batch_size': 50, 'gpu': 1}
+2026-02-22 15:12:31,678 - INFO - ================================================================================
+2026-02-22 15:12:31,762 - INFO - Using device: cuda:1
+2026-02-22 15:12:31,762 - INFO - ==> Preparing test data..
+2026-02-22 15:12:32,381 - INFO - Test samples: 10000
+2026-02-22 15:12:32,381 - INFO - ==> Rebuilding model: vit_base_patch16_224
+2026-02-22 15:12:33,806 - INFO - ==> Loading checkpoint: /home/gourish/work/ishan/fast-differential-privacy/examples/image_classification/logs/CIFAR-100/training_vit_base_patch16_224_20260222_133713/best_model.pth
+2026-02-22 15:12:37,876 - INFO - Checkpoint loaded successfully.
+2026-02-22 15:12:37,877 - INFO - ==> Wrapping model for last-6 layer CLS extraction
+2026-02-22 15:12:37,877 - INFO - Model has 12 blocks. Monitoring blocks 6 to 11 (last 6 blocks, 0-indexed).
+2026-02-22 15:12:37,878 - INFO - 
+================================================================================
+2026-02-22 15:12:37,878 - INFO - PER-LAYER CLS TOKEN ACCURACY (last k blocks, head reused from final layer)
+2026-02-22 15:12:37,878 - INFO - ================================================================================
+2026-02-22 15:12:54,354 - INFO -   Block   6  (last- 6)  Acc: 1.200%  (120/10000)
+2026-02-22 15:12:54,354 - INFO -   Block   7  (last- 5)  Acc: 1.420%  (142/10000)
+2026-02-22 15:12:54,354 - INFO -   Block   8  (last- 4)  Acc: 3.920%  (392/10000)
+2026-02-22 15:12:54,354 - INFO -   Block   9  (last- 3)  Acc: 14.600%  (1460/10000)
+2026-02-22 15:12:54,354 - INFO -   Block  10  (last- 2)  Acc: 63.930%  (6393/10000)
+2026-02-22 15:12:54,354 - INFO -   Block  11  (last- 1)  Acc: 79.510%  (7951/10000)
+2026-02-22 15:12:54,354 - INFO - 
+  [Reference] Final layer exact path  Acc: 79.510%  (7951/10000)
+2026-02-22 15:12:54,354 - INFO - 
+================================================================================
+2026-02-22 15:12:54,354 - INFO - SUMMARY
+2026-02-22 15:12:54,354 - INFO - ================================================================================
+2026-02-22 15:12:54,354 - INFO -    Block    From End    Accuracy   Drop vs Final
+2026-02-22 15:12:54,354 - INFO - --------------------------------------------------
+2026-02-22 15:12:54,354 - INFO -        6      last-6      1.200%        +78.310%
+2026-02-22 15:12:54,354 - INFO -        7      last-5      1.420%        +78.090%
+2026-02-22 15:12:54,354 - INFO -        8      last-4      3.920%        +75.590%
+2026-02-22 15:12:54,354 - INFO -        9      last-3     14.600%        +64.910%
+2026-02-22 15:12:54,354 - INFO -       10      last-2     63.930%        +15.580%
+2026-02-22 15:12:54,355 - INFO -       11      last-1     79.510%         +0.000%
+2026-02-22 15:12:54,355 - INFO - --------------------------------------------------
+2026-02-22 15:12:54,355 - INFO -    final      last-1     79.510%     (reference)  ← exact trained path
+2026-02-22 15:12:54,355 - INFO - ================================================================================
+2026-02-22 15:12:54,355 - INFO - CSV saved to: eval_results/vit_base_patch16_224_CIFAR100_k6_20260222_151231/cls_eval_vit_base_patch16_224_CIFAR100_k6.csv
+2026-02-22 15:12:54,355 - INFO - JSON saved to: eval_results/vit_base_patch16_224_CIFAR100_k6_20260222_151231/cls_eval_vit_base_patch16_224_CIFAR100_k6.json
+2026-02-22 15:12:54,355 - INFO - 
+Log saved to: eval_results/vit_base_patch16_224_CIFAR100_k6_20260222_151231
+2026-02-22 15:12:54,355 - INFO - Done.

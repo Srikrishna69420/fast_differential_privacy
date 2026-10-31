@@ -1,0 +1,41 @@
+2026-02-21 21:37:14,212 - INFO - ================================================================================
+2026-02-21 21:37:14,213 - INFO - CLS LAYER EVALUATION
+2026-02-21 21:37:14,213 - INFO - ================================================================================
+2026-02-21 21:37:14,213 - INFO - Arguments: {'checkpoint': '/home/gourish/work/ishan/fast-differential-privacy/examples/image_classification/logs/CIFAR-100/training_deit_base_patch16_224_20260221_195823/best_model.pth', 'model': 'deit_base_patch16_224', 'data': 'CIFAR100', 'cls_k': 4, 'dimension': 224, 'batch_size': 50, 'gpu': 0}
+2026-02-21 21:37:14,213 - INFO - ================================================================================
+2026-02-21 21:37:14,296 - INFO - Using device: cuda:0
+2026-02-21 21:37:14,296 - INFO - ==> Preparing test data..
+2026-02-21 21:37:14,943 - INFO - Test samples: 10000
+2026-02-21 21:37:14,943 - INFO - ==> Rebuilding model: deit_base_patch16_224
+2026-02-21 21:37:16,341 - INFO - ==> Loading checkpoint: /home/gourish/work/ishan/fast-differential-privacy/examples/image_classification/logs/CIFAR-100/training_deit_base_patch16_224_20260221_195823/best_model.pth
+2026-02-21 21:38:14,958 - INFO - Checkpoint loaded successfully.
+2026-02-21 21:38:14,958 - INFO - ==> Wrapping model for last-4 layer CLS extraction
+2026-02-21 21:38:14,958 - INFO - Model has 12 blocks. Monitoring blocks 8 to 11 (last 4 blocks, 0-indexed).
+2026-02-21 21:38:14,959 - INFO - 
+================================================================================
+2026-02-21 21:38:14,959 - INFO - PER-LAYER CLS TOKEN ACCURACY (last k blocks, head reused from final layer)
+2026-02-21 21:38:14,959 - INFO - ================================================================================
+2026-02-21 21:39:36,059 - INFO -   Block   8  (last- 4)  Acc: 13.950%  (1395/10000)
+2026-02-21 21:39:36,059 - INFO -   Block   9  (last- 3)  Acc: 43.590%  (4359/10000)
+2026-02-21 21:39:36,059 - INFO -   Block  10  (last- 2)  Acc: 71.970%  (7197/10000)
+2026-02-21 21:39:36,059 - INFO -   Block  11  (last- 1)  Acc: 76.910%  (7691/10000)
+2026-02-21 21:39:36,059 - INFO - 
+  [Reference] Final layer exact path  Acc: 76.910%  (7691/10000)
+2026-02-21 21:39:36,059 - INFO - 
+================================================================================
+2026-02-21 21:39:36,059 - INFO - SUMMARY
+2026-02-21 21:39:36,059 - INFO - ================================================================================
+2026-02-21 21:39:36,059 - INFO -    Block    From End    Accuracy   Drop vs Final
+2026-02-21 21:39:36,059 - INFO - --------------------------------------------------
+2026-02-21 21:39:36,059 - INFO -        8      last-4     13.950%        +62.960%
+2026-02-21 21:39:36,059 - INFO -        9      last-3     43.590%        +33.320%
+2026-02-21 21:39:36,060 - INFO -       10      last-2     71.970%         +4.940%
+2026-02-21 21:39:36,060 - INFO -       11      last-1     76.910%         +0.000%
+2026-02-21 21:39:36,060 - INFO - --------------------------------------------------
+2026-02-21 21:39:36,060 - INFO -    final      last-1     76.910%     (reference)  ← exact trained path
+2026-02-21 21:39:36,060 - INFO - ================================================================================
+2026-02-21 21:39:36,060 - INFO - CSV saved to: eval_results/deit_base_patch16_224_CIFAR100_k4_20260221_213714/cls_eval_deit_base_patch16_224_CIFAR100_k4.csv
+2026-02-21 21:39:36,060 - INFO - JSON saved to: eval_results/deit_base_patch16_224_CIFAR100_k4_20260221_213714/cls_eval_deit_base_patch16_224_CIFAR100_k4.json
+2026-02-21 21:39:36,060 - INFO - 
+Log saved to: eval_results/deit_base_patch16_224_CIFAR100_k4_20260221_213714
+2026-02-21 21:39:36,060 - INFO - Done.

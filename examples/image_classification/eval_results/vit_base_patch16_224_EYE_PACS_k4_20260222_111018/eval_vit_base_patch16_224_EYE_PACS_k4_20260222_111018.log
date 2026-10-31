@@ -1,0 +1,41 @@
+2026-02-22 11:10:18,338 - INFO - ================================================================================
+2026-02-22 11:10:18,338 - INFO - CLS LAYER EVALUATION
+2026-02-22 11:10:18,338 - INFO - ================================================================================
+2026-02-22 11:10:18,338 - INFO - Arguments: {'checkpoint': '/home/gourish/work/ishan/fast-differential-privacy/examples/image_classification/vit_base_patch16_224_EYE_PACS_BK-MixOpt_eps3_10_0.0005.pth', 'model': 'vit_base_patch16_224', 'data': 'EYE_PACS', 'cls_k': 4, 'dimension': 224, 'batch_size': 50, 'gpu': 2}
+2026-02-22 11:10:18,338 - INFO - ================================================================================
+2026-02-22 11:10:18,417 - INFO - Using device: cuda:2
+2026-02-22 11:10:18,417 - INFO - ==> Preparing test data..
+2026-02-22 11:10:18,421 - INFO - Test samples: 7026
+2026-02-22 11:10:18,422 - INFO - ==> Rebuilding model: vit_base_patch16_224
+2026-02-22 11:10:19,806 - INFO - ==> Loading checkpoint: /home/gourish/work/ishan/fast-differential-privacy/examples/image_classification/vit_base_patch16_224_EYE_PACS_BK-MixOpt_eps3_10_0.0005.pth
+2026-02-22 11:10:24,188 - INFO - Checkpoint loaded successfully.
+2026-02-22 11:10:24,188 - INFO - ==> Wrapping model for last-4 layer CLS extraction
+2026-02-22 11:10:24,188 - INFO - Model has 12 blocks. Monitoring blocks 8 to 11 (last 4 blocks, 0-indexed).
+2026-02-22 11:10:24,189 - INFO - 
+================================================================================
+2026-02-22 11:10:24,189 - INFO - PER-LAYER CLS TOKEN ACCURACY (last k blocks, head reused from final layer)
+2026-02-22 11:10:24,189 - INFO - ================================================================================
+2026-02-22 11:12:17,195 - INFO -   Block   8  (last- 4)  Acc: 50.100%  (3520/7026)
+2026-02-22 11:12:17,195 - INFO -   Block   9  (last- 3)  Acc: 74.352%  (5224/7026)
+2026-02-22 11:12:17,195 - INFO -   Block  10  (last- 2)  Acc: 74.651%  (5245/7026)
+2026-02-22 11:12:17,195 - INFO -   Block  11  (last- 1)  Acc: 75.007%  (5270/7026)
+2026-02-22 11:12:17,195 - INFO - 
+  [Reference] Final layer exact path  Acc: 75.007%  (5270/7026)
+2026-02-22 11:12:17,195 - INFO - 
+================================================================================
+2026-02-22 11:12:17,195 - INFO - SUMMARY
+2026-02-22 11:12:17,195 - INFO - ================================================================================
+2026-02-22 11:12:17,195 - INFO -    Block    From End    Accuracy   Drop vs Final
+2026-02-22 11:12:17,195 - INFO - --------------------------------------------------
+2026-02-22 11:12:17,195 - INFO -        8      last-4     50.100%        +24.907%
+2026-02-22 11:12:17,196 - INFO -        9      last-3     74.352%         +0.655%
+2026-02-22 11:12:17,196 - INFO -       10      last-2     74.651%         +0.356%
+2026-02-22 11:12:17,196 - INFO -       11      last-1     75.007%         +0.000%
+2026-02-22 11:12:17,196 - INFO - --------------------------------------------------
+2026-02-22 11:12:17,196 - INFO -    final      last-1     75.007%     (reference)  ← exact trained path
+2026-02-22 11:12:17,196 - INFO - ================================================================================
+2026-02-22 11:12:17,196 - INFO - CSV saved to: eval_results/vit_base_patch16_224_EYE_PACS_k4_20260222_111018/cls_eval_vit_base_patch16_224_EYE_PACS_k4.csv
+2026-02-22 11:12:17,196 - INFO - JSON saved to: eval_results/vit_base_patch16_224_EYE_PACS_k4_20260222_111018/cls_eval_vit_base_patch16_224_EYE_PACS_k4.json
+2026-02-22 11:12:17,196 - INFO - 
+Log saved to: eval_results/vit_base_patch16_224_EYE_PACS_k4_20260222_111018
+2026-02-22 11:12:17,197 - INFO - Done.

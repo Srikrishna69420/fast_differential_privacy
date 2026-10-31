@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "model": "vit_base_patch16_224",
+    "data": "CIFAR100",
+    "checkpoint": "/home/gourish/work/ishan/fast-differential-privacy/examples/image_classification/logs/CIFAR-100/training_vit_base_patch16_224_20260222_133713/best_model.pth",
+    "cls_k": 6,
+    "timestamp": "2026-02-22T15:12:54.355395"
+  },
+  "per_layer_results": [
+    {
+      "layer_index": 6,
+      "layer_from_end": 6,
+      "correct": 120,
+      "total": 10000,
+      "accuracy": 1.2
+    },
+    {
+      "layer_index": 7,
+      "layer_from_end": 5,
+      "correct": 142,
+      "total": 10000,
+      "accuracy": 1.42
+    },
+    {
+      "layer_index": 8,
+      "layer_from_end": 4,
+      "correct": 392,
+      "total": 10000,
+      "accuracy": 3.92
+    },
+    {
+      "layer_index": 9,
+      "layer_from_end": 3,
+      "correct": 1460,
+      "total": 10000,
+      "accuracy": 14.6
+    },
+    {
+      "layer_index": 10,
+      "layer_from_end": 2,
+      "correct": 6393,
+      "total": 10000,
+      "accuracy": 63.93
+    },
+    {
+      "layer_index": 11,
+      "layer_from_end": 1,
+      "correct": 7951,
+      "total": 10000,
+      "accuracy": 79.51
+    }
+  ],
+  "final_layer_reference": {
+    "layer_index": 11,
+    "layer_from_end": 1,
+    "correct": 7951,
+    "total": 10000,
+    "accuracy": 79.51,
+    "note": "true final-layer output (exact trained path)"
+  },
+  "accuracy_drop_vs_final": [
+    {
+      "layer_index": 6,
+      "layer_from_end": 6,
+      "accuracy_drop": 78.31
+    },
+    {
+      "layer_index": 7,
+      "layer_from_end": 5,
+      "accuracy_drop": 78.09
+    },
+    {
+      "layer_index": 8,
+      "layer_from_end": 4,
+      "accuracy_drop": 75.59
+    },
+    {
+      "layer_index": 9,
+      "layer_from_end": 3,
+      "accuracy_drop": 64.91
+    },
+    {
+      "layer_index": 10,
+      "layer_from_end": 2,
+      "accuracy_drop": 15.58
+    },
+    {
+      "layer_index": 11,
+      "layer_from_end": 1,
+      "accuracy_drop": 0.0
+    }
+  ]
+}

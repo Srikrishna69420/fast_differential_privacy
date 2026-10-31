@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "model": "vit_base_patch16_224",
+    "data": "EYE_PACS",
+    "checkpoint": "/home/gourish/work/ishan/fast-differential-privacy/examples/image_classification/vit_base_patch16_224_EYE_PACS_BK-MixOpt_eps3_10_0.0005.pth",
+    "cls_k": 4,
+    "timestamp": "2026-02-22T11:12:17.196636"
+  },
+  "per_layer_results": [
+    {
+      "layer_index": 8,
+      "layer_from_end": 4,
+      "correct": 3520,
+      "total": 7026,
+      "accuracy": 50.1
+    },
+    {
+      "layer_index": 9,
+      "layer_from_end": 3,
+      "correct": 5224,
+      "total": 7026,
+      "accuracy": 74.352
+    },
+    {
+      "layer_index": 10,
+      "layer_from_end": 2,
+      "correct": 5245,
+      "total": 7026,
+      "accuracy": 74.651
+    },
+    {
+      "layer_index": 11,
+      "layer_from_end": 1,
+      "correct": 5270,
+      "total": 7026,
+      "accuracy": 75.007
+    }
+  ],
+  "final_layer_reference": {
+    "layer_index": 11,
+    "layer_from_end": 1,
+    "correct": 5270,
+    "total": 7026,
+    "accuracy": 75.007,
+    "note": "true final-layer output (exact trained path)"
+  },
+  "accuracy_drop_vs_final": [
+    {
+      "layer_index": 8,
+      "layer_from_end": 4,
+      "accuracy_drop": 24.907
+    },
+    {
+      "layer_index": 9,
+      "layer_from_end": 3,
+      "accuracy_drop": 0.655
+    },
+    {
+      "layer_index": 10,
+      "layer_from_end": 2,
+      "accuracy_drop": 0.356
+    },
+    {
+      "layer_index": 11,
+      "layer_from_end": 1,
+      "accuracy_drop": 0.0
+    }
+  ]
+}

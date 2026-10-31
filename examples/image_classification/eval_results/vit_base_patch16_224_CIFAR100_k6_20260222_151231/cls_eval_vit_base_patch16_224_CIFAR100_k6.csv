@@ -1,0 +1,8 @@
+layer_index,layer_from_end,accuracy,correct,total,note
+6,6,1.2,120,10000,
+7,5,1.42,142,10000,
+8,4,3.92,392,10000,
+9,3,14.6,1460,10000,
+10,2,63.93,6393,10000,
+11,1,79.51,7951,10000,
+11,1,79.51,7951,10000,true final-layer output (exact trained path)
